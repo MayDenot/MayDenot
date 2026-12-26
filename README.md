@@ -1,7 +1,3 @@
-<div align="center">
-
-<img src="assets/setup-byn.png" alt="Mi setup de trabajo" width="600" />
-
 # Hola, soy Mayra 👋
 
 ### Desarrolladora Backend Junior · Java y Spring Boot
